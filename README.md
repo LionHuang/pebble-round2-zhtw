@@ -8,7 +8,7 @@
 | --- | --- | --- |
 | ![繁中顯示設定](preview/text-size.png) | ![較小、預設和較大](preview/text-options.png) | ![睡眠摘要](preview/sleep-summary.png) |
 
-以上畫面來自模擬器。[更多示意圖](preview/README.md)
+以上畫面來自模擬器。[實機照片與更多示意圖](preview/README.md)
 
 ## 安裝
 
