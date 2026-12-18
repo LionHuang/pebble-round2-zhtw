@@ -1,0 +1,14 @@
+Pebble Round 2 繁體中文語言包 v16
+
+Noto Sans CJK TC Regular 2.004
+Copyright © 2014–2021 Adobe (http://www.adobe.com/).
+保留上游署名。語言包內的點陣字型由上游 OTF 重新繪製。
+授權：SIL Open Font License 1.1，見 NotoSansCJK-LICENSE.txt。
+來源：https://github.com/notofonts/noto-cjk/tree/Sans2.004/Sans
+
+PebbleOS 與 PebbleOS translations
+pbpack.py 和 stm32_crc.py 的上游著作權標示為 Copyright 2024 Google LLC。
+系統翻譯源自 Core Devices PebbleOS translations，已加入台灣用語、相容翻譯與睡眠時間單位修正。
+授權：Apache License 2.0，見 Apache-2.0.txt。
+來源：https://github.com/coredevices/PebbleOS
+來源：https://github.com/coredevices/pebbleos-translations

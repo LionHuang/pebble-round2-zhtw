@@ -1,0 +1,5 @@
+__pycache__/
+*.pbl
+*.otf
+*.mo
+pebble_round2_zhtw_v16_noto.json
