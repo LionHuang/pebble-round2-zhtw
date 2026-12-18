@@ -1,8 +1,10 @@
-# Pebble Round 2 繁體中文語言包
+# Pebble Round 2｜更好的繁體中文語言包
 
-為台灣使用者製作的社群語言包。提供繁中系統介面與中日文通知字型，並針對 Round 2 的圓形螢幕調整字級和留白。v16 已在 Pebble Round 2 實機確認繁中與日文通知正常，並在 Gabbro 模擬器驗證文字大小與睡眠畫面。
+為台灣使用者製作的社群語言包。系統介面採台灣繁體中文，通知支援**繁體中文、簡體中文和日文**，依手機傳來的文字顯示。字級和留白針對 Round 2 的圓形螢幕調整。繁中與日文通知已在 Round 2 實機驗證，簡中已核對字庫覆蓋。文字大小與睡眠畫面已在 Gabbro 模擬器驗證。
 
 **[下載 v16 安裝檔](https://github.com/LionHuang/pebble-round2-zhtw/releases/download/v16/pebble_round2_zhtw_v16_noto.pbl)**
+
+[獅子說書實測文章](https://www.liontalks.tw/featured/pebble-round-2-better-zh-tw-fonts/) · [Lion 的 Threads](https://www.threads.com/@lionhuang)
 
 | 預設字級 | 文字大小選項 | 睡眠統計 |
 | --- | --- | --- |
